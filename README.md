@@ -1,0 +1,3 @@
+# Khums V7.0.0
+Upload the contents of this folder to the existing Khums GitHub Pages repository after review. Do not delete existing local storage. V7 uses a separate key; legacy data can be exported but automatic migration is not implemented. The preview is standalone HTML; use the full package on HTTPS for PWA installation. 
+Decisions: pension exemption is opt-in only because general exemption was not verified; lowest-balance method remains an estimate; unpaid previous year blocks final carry-forward; short months use last day; historic corrections limited to latest record. Icon is a temporary replacement, not the previously approved asset. Syntax and three formula examples tested in Node; browser/device/offline and migration tests remain. No publication performed.
